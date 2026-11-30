@@ -11,7 +11,7 @@
 <text x="190" y="280" fill="#B6A3AC">wumpus-world-game  retirement-fund-research  food-fest</text>
 <text x="68" y="319" fill="#F8F0F3">echo $DIRECTION</text><text x="210" y="319" fill="#C77B9B">&gt;</text><text x="240" y="319" fill="#B6A3AC">data analysis > predictive analytics > data engineering</text>
 <text x="68" y="355" fill="#C77B9B">learning by building · asking better questions · finding useful patterns</text></g>
-<rect x="840" y="40" width="320" height="340" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/><text class="mono" x="870" y="82" font-size="15" letter-spacing="2" fill="#C77B9B">CURRENT FOCUS</text>
+<rect x="840" y="40" width="320" height="340" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".3"/><text class="mono" x="870" y="82" font-size="16" letter-spacing="2" fill="#C77B9B">CURRENT FOCUS</text>
 <text class="sans" x="870" y="136" font-size="30" fill="#F8F0F3">Data Analytics</text><text class="sans" x="870" y="164" font-size="18" fill="#B6A3AC">Python · SQL · Excel</text><path d="M870 190H1128" stroke="#C77B9B" stroke-opacity=".3"/>
-<text class="mono" x="870" y="228" font-size="15" letter-spacing="1.6" fill="#C77B9B">EXPLORING NEXT</text><text class="sans" x="870" y="273" font-size="24" fill="#F8F0F3">Predictive Analytics</text><text class="sans" x="870" y="302" font-size="18" fill="#B6A3AC">Research · Modelling</text><text class="sans" x="870" y="331" font-size="18" fill="#B6A3AC">Data Engineering</text>
+<text class="mono" x="870" y="228" font-size="16" letter-spacing="1.6" fill="#C77B9B">EXPLORING NEXT</text><text class="sans" x="870" y="273" font-size="24" fill="#F8F0F3">Predictive Analytics</text><text class="sans" x="870" y="302" font-size="18" fill="#B6A3AC">Research · Modelling</text><text class="sans" x="870" y="331" font-size="18" fill="#B6A3AC">Data Engineering</text>
 </svg>
