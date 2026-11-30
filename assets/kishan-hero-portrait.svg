@@ -7,7 +7,7 @@
  <linearGradient id="name" x1="60" y1="0" x2="650" y2="0"><stop stop-color="#F8F0F3"/><stop offset=".58" stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B"/></linearGradient>
  <linearGradient id="rule"><stop stop-color="#C77B9B" stop-opacity="0"/><stop offset=".2" stop-color="#E5B5C7"/><stop offset=".78" stop-color="#701A3D"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient>
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C77B9B" stroke-opacity=".07"/></pattern>
- <clipPath id="arch"><path d="M845 393V205a130 130 0 0 1 260 0v188z"/></clipPath>
+ <clipPath id="portrait-clip"><circle cx="1000" cy="180" r="126"/></clipPath>
  <linearGradient id="photoGrade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#190B12" stop-opacity="0"/><stop offset=".88" stop-color="#190B12" stop-opacity=".35"/><stop offset="1" stop-color="#10070C" stop-opacity=".8"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
 </defs>
@@ -247,7 +247,8 @@ DrMQUQBnm+8TbF5B92eiOicSrqcF+d+8ztLHcRlVriX2rqZa1FXTn+EFri5r
 xGb/AHU1QIELpfQfttiHWr16s/PrBNGdesdtBt8v9QhSlCoytC870vBFHEjg
 Pf1lGrE5j9InFfWMH9zXWDE/KYGZz6fx6QU/uK0NyzziD5ypzNZmXvBU/9k=
 " x="865" y="45" width="270" height="270" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait-clip)"/>
-  <circle cx="1000" cy="180" r="128" fill="none" stroke="#C77B9B" stroke-opacity=".6" stroke-width="1.5"/>
+  <circle cx="1000" cy="180" r="128" fill="none" stroke="#E5B5C7" stroke-opacity=".98" stroke-width="2.5"/>
+  <circle cx="1000" cy="180" r="134" fill="none" stroke="#C77B9B" stroke-opacity=".55" stroke-width="1"/>
   <text class="mono" x="1000" y="343" text-anchor="middle" font-size="10" letter-spacing="2.5" fill="#C77B9B">LEARN  ·  BUILD  ·  ANALYSE</text>
 </g>
 <g class="mono" fill="#B6A3AC" font-size="10" letter-spacing="1.6"><text x="844" y="444">MANIPAL, INDIA</text><text x="1120" y="444" text-anchor="end">BCA · 9.6 CGPA</text></g>
