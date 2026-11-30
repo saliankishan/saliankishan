@@ -15,14 +15,14 @@
 <rect width="1200" height="480" rx="20" fill="url(#bg)"/><rect width="1200" height="480" rx="20" fill="url(#grid)" opacity=".9"/>
 <ellipse cx="970" cy="190" rx="300" ry="250" fill="url(#lightA)"/><ellipse cx="780" cy="410" rx="260" ry="160" fill="url(#lightB)"/>
 <rect x=".5" y=".5" width="1199" height="479" rx="19.5" fill="none" stroke="#C77B9B" stroke-opacity=".22"/>
-<text class="mono rise" x="62" y="55" font-size="12" letter-spacing="3" fill="#C77B9B">~/KISHAN $ BUILD — WITH CURIOSITY</text>
-<g class="rise delay"><text class="mono" x="62" y="113" font-size="12" letter-spacing="3" fill="#E5B5C7">DATA · ANALYSIS · PROBLEM SOLVING</text>
+<text class="mono rise" x="62" y="55" font-size="15" letter-spacing="3" fill="#C77B9B">~/KISHAN $ BUILD — WITH CURIOSITY</text>
+<g class="rise delay"><text class="mono" x="62" y="113" font-size="15" letter-spacing="3" fill="#E5B5C7">DATA · ANALYSIS · PROBLEM SOLVING</text>
 <text class="sans" x="58" y="205" font-size="76" font-weight="720" letter-spacing="-4" fill="url(#name)">Kishan D</text>
 <text class="serif" x="60" y="270" font-size="68" font-style="italic" font-weight="400" letter-spacing="-2" fill="#E5B5C7">Salian.</text>
 <path d="M62 302H665" stroke="url(#rule)" stroke-width="1.5"/>
-<text class="sans" x="62" y="346" font-size="20" fill="#F8F0F3">Turning curiosity into clarity.</text>
-<text class="sans" x="62" y="378" font-size="15" fill="#B6A3AC">MCA student · MIT Manipal · Aspiring Data Analyst</text>
-<text class="mono" x="62" y="425" font-size="12" letter-spacing="1.3" fill="#C77B9B">PYTHON  /  SQL  /  EXCEL  /  PREDICTIVE ANALYTICS</text></g>
+<text class="sans" x="62" y="346" font-size="22" fill="#F8F0F3">Turning curiosity into clarity.</text>
+<text class="sans" x="62" y="378" font-size="18" fill="#B6A3AC">MCA student · MIT Manipal · Aspiring Data Analyst</text>
+<text class="mono" x="62" y="425" font-size="15" letter-spacing="1.3" fill="#C77B9B">PYTHON  /  SQL  /  EXCEL  /  PREDICTIVE ANALYTICS</text></g>
 <g class="fade">
   <circle cx="1000" cy="183" r="145" fill="#C77B9B" opacity=".16" filter="url(#portrait-shadow)"/>
   <circle cx="1000" cy="180" r="132" fill="#24121B" stroke="#C77B9B" stroke-opacity=".65" stroke-width="2"/>
@@ -249,7 +249,7 @@ Pf1lGrE5j9InFfWMH9zXWDE/KYGZz6fx6QU/uK0NyzziD5ypzNZmXvBU/9k=
 " x="865" y="45" width="270" height="270" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait-clip)"/>
   <circle cx="1000" cy="180" r="128" fill="none" stroke="#E5B5C7" stroke-opacity=".98" stroke-width="2.5"/>
   <circle cx="1000" cy="180" r="134" fill="none" stroke="#C77B9B" stroke-opacity=".55" stroke-width="1"/>
-  <text class="mono" x="1000" y="343" text-anchor="middle" font-size="10" letter-spacing="2.5" fill="#C77B9B">LEARN  ·  BUILD  ·  ANALYSE</text>
+  <text class="mono" x="1000" y="343" text-anchor="middle" font-size="13" letter-spacing="2.5" fill="#C77B9B">LEARN  ·  BUILD  ·  ANALYSE</text>
 </g>
-<g class="mono" fill="#B6A3AC" font-size="10" letter-spacing="1.6"><text x="844" y="444">MANIPAL, INDIA</text><text x="1120" y="444" text-anchor="end">BCA · 9.6 CGPA</text></g>
+<g class="mono" fill="#B6A3AC" font-size="13" letter-spacing="1.6"><text x="844" y="444">MANIPAL, INDIA</text><text x="1120" y="444" text-anchor="end">BCA · 9.6 CGPA</text></g>
 </svg>
