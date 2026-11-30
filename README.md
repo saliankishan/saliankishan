@@ -2,13 +2,6 @@
   <img src="assets/kishan-hero-portrait.svg" width="100%" alt="Kishan D Salian — MCA student at MIT Manipal and aspiring Data Analyst. Turning curiosity into clarity."/>
 </a>
 
-<p align="center">
-  <a href="https://saliankishan.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Beyond_the_Build-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Portfolio website"/></a>
-  <a href="https://www.linkedin.com/in/kishan-salian/"><img src="https://img.shields.io/badge/LinkedIn-Connect-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=linkedin" alt="LinkedIn profile"/></a>
-  <a href="mailto:saliankishan727@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email Kishan"/></a>
-  <a href="https://github.com/saliankishan"><img src="https://img.shields.io/badge/GitHub-Follow-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"/></a>
-</p>
-
 <p align="center">MCA Student · MIT Manipal · Aspiring Data Analyst</p>
 
 <img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Kishan."/>
@@ -67,10 +60,10 @@
 <img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let's connect."/>
 
 <p align="center">
-  <a href="mailto:saliankishan727@gmail.com"><img src="https://img.shields.io/badge/Email-saliankishan727%40gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email Kishan"/></a>
-  <a href="https://www.linkedin.com/in/kishan-salian/"><img src="https://img.shields.io/badge/LinkedIn-kishan--salian-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=linkedin" alt="LinkedIn profile"/></a>
-  <a href="https://github.com/saliankishan"><img src="https://img.shields.io/badge/GitHub-saliankishan-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"/></a>
   <a href="https://saliankishan.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Beyond_the_Build-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Portfolio website"/></a>
+  <a href="https://www.linkedin.com/in/kishan-salian/"><img src="https://img.shields.io/badge/LinkedIn-Connect-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=linkedin" alt="LinkedIn profile"/></a>
+  <a href="mailto:saliankishan727@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email Kishan"/></a>
+  <a href="https://github.com/saliankishan"><img src="https://img.shields.io/badge/GitHub-Follow-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"/></a>
 </p>
 
 <a href="https://saliankishan.github.io/portfolio/">
