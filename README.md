@@ -8,7 +8,7 @@
 <img src="assets/about-intro.svg" width="100%" alt="About Kishan: MCA student at MIT Manipal, BCA graduate with CGPA 9.6, interested in data analytics, Python, SQL, Excel and predictive analytics."/>
 
 <img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Proof, on the record."/>
-<img src="assets/achievement-motif.svg" width="100%" alt="First prize at Cyber Quest, NITTE; second prize at Mahaveer Debugging Competition; BCA CGPA 9.6; two years as an NSS volunteer."/>
+<img src="assets/achievement-motif.svg" width="100%" alt="First prize at Cyber Quest, NITTE; Second prize at Mahaveer Debugging Competition; BCA CGPA 9.6; two years as an NSS volunteer."/>
 
 <img src="assets/title-work.svg" width="100%" alt="03 Selected work — Projects, built to learn."/>
 
@@ -20,7 +20,7 @@
 <img src="assets/project-02.svg" width="100%" alt="Weather Dashboard: a Flask and Python weather app with current conditions, five-day forecast, city comparison, maps and history."/>
 <p align="center">
   <a href="https://github.com/saliankishan/Weather-Dashboard"><img src="https://img.shields.io/badge/Repository-Weather_Dashboard-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Weather Dashboard repository"/></a>
-  <a href="https://saliankishan.github.io/Weather-Dashboard/"><img src="https://img.shields.io/badge/Live_demo-GitHub_Pages-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Weather Dashboard live demo"/></a>
+  <a href="https://saliankishan.github.io/Weather-Dashboard/"><img src="https://img.shields.io/badge/Live_demo-GitHub_Pages-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Weather Dashboard Live Demo"/></a>
 </p>
 
 <img src="assets/project-03.svg" width="100%" alt="College Helpdesk Chatbot: a Flask and NLP chatbot with admin intent management, login and analytics."/>
